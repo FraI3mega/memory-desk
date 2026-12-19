@@ -145,6 +145,7 @@ body {
   width: 320px;
   height: 300px;
   margin-top: -150px;
+  padding: 5px;
 }
 
 #movie-drawer {
