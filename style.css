@@ -21,7 +21,7 @@ body {
 .stage {
   position: relative;
   width: 708px;
-  height: 408px;
+  height: 508px;
 }
 
 .drawer {
@@ -77,12 +77,12 @@ body {
   background-size: 80px;
 }
 
-#note {
+#movie {
   top: 230px;
   left: 220px;
 }
 
-#drawing {
+#website {
   top: 10px;
   left: 270px;
 }
@@ -92,12 +92,105 @@ body {
   left: 20px;
 }
 
-#website {
+#drawing {
   top: 430px;
   left: 350px;
 }
 
-#movie {
+#note {
   top: 230px;
   left: 600px;
+}
+
+.stage,
+.drawer {
+  transition: transform 0.6s;
+}
+
+
+#drawing-drawer {
+  bottom: 8px;
+  left: 50%;
+  width: 460px;
+  height: 180px;
+  margin-left: -230px;
+}
+
+#website-drawer {
+  top: 8px;
+  left: 50%;
+  width: 460px;
+  height: 180px;
+  margin-left: -230px;
+}
+
+#song-drawer {
+  top: 50%;
+  left: 8px;
+  width: 320px;
+  height: 300px;
+  margin-top: -150px;
+}
+
+#note-drawer {
+  top: 50%;
+  right: 8px;
+  width: 320px;
+  height: 300px;
+  margin-top: -150px;
+}
+
+#movie-drawer {
+  top: 50%;
+  left: 50%;
+  width: 420px;
+  height: 300px;
+  margin: -150px 0 0 -210px;
+  z-index: 2;
+  transform: scale(0);
+}
+
+.stage.open-drawing {
+  transform: translateY(-100px);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-drawing #drawing-drawer {
+  transform: translateY(100%);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-website {
+  transform: translateY(100px);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-website #website-drawer {
+  transform: translateY(-100%);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-song {
+  transform: translateX(150px);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-song #song-drawer {
+  transform: translateX(-102%);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-note {
+  transform: translateX(-150px);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-note #note-drawer {
+  transform: translateX(102.6%);
+  transition: transform 0.6s 0.4s;
+}
+
+.stage.open-movie #movie-drawer {
+  transform: scale(1);
+  transition: transform 0.6s 0.4s;
 }

@@ -1,5 +1,6 @@
 // 1. grab the glass from the page
 const glass = document.querySelector(".magnifying-glass");
+const stage = document.querySelector(".stage");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -32,9 +33,11 @@ document.onkeydown = function (event) {
   // d. move: put the glass at the new position
   glass.style.left = x - 10 + "px";
   glass.style.top = y - 10 + "px";
+  stage.className = "stage";
   document.querySelectorAll(".object").forEach((object) => {
     if (object.offsetLeft == x && object.offsetTop == y) {
       object.classList.add("big");
+      stage.classList.add(`open-${object.id}`);
     } else {
       object.classList.remove("big");
     }
