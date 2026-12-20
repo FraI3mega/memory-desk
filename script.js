@@ -1,6 +1,7 @@
 // 1. grab the glass from the page
 const glass = document.querySelector(".magnifying-glass");
 const stage = document.querySelector(".stage");
+const sound = new Audio("drawer_open.mp3");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -38,6 +39,7 @@ document.onkeydown = function (event) {
     if (object.offsetLeft == x && object.offsetTop == y) {
       object.classList.add("big");
       stage.classList.add(`open-${object.id}`);
+      sound.play();
     } else {
       object.classList.remove("big");
     }
