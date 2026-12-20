@@ -116,6 +116,9 @@ body {
   width: 460px;
   height: 400px;
   margin-left: -230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #website-drawer {
